@@ -1,5 +1,7 @@
 # Foundations of Modern Probability I
 
+本手册的课程材料来源于复旦大学大数据学院 2026 年秋季《现代概率论基础 I》课程，授课教师为[张静茹](https://jingru-zhang.github.io/index.html)。
+
 A Chinese-language personal study guide for the Fall 2026 course. Visit [the course website](https://jaric-zhang.github.io/modern-probability-i/), or open the local index.html in a modern browser. The site includes prerendered LaTeX equations and embeds the KaTeX fonts for offline reading.
 
 - Twelve dated lecture summaries from September 10 through December 3.
