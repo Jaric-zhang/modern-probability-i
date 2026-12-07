@@ -1,2 +1,11 @@
-# modern-probability-i
-现代概率论基础 I · 课堂、教材与六十道复习题
+# Foundations of Modern Probability I
+
+A Chinese-language personal study guide for the Fall 2026 course. Visit [the course website](https://jaric-zhang.github.io/modern-probability-i/), or open the local index.html in a modern browser. The site includes prerendered LaTeX equations and embeds the KaTeX fonts for offline reading.
+
+- Twelve dated lecture summaries from September 10 through December 3.
+- Nineteen bilingual reading topics keyed to the printed pages of Rick Durrett's fifth edition.
+- Four proof sequences for revision, five downloadable homework sheets with twenty-seven worked solutions, and sixty searchable practice exercises with worked answers.
+
+The ten original files are maintained in the [private materials repository](https://github.com/Jaric-zhang/modern-probability-i-materials). The five homework PDFs are also available publicly under materials/. Durrett's reference book is available from [the author's site](https://sites.math.duke.edu/~rtd/PTE/pte.html).
+
+GitHub Pages serves the root of the main branch. No build step or API keys are required.
